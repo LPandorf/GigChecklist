@@ -1,28 +1,31 @@
 #top {
   position: fixed;
-  display: flex;
   flex-direction: column;
+  justify-content: center;
   left: 0;
   right: 0;
-  text-align: center;
-  height: 110px;
+  top: 0;
+  /*text-align: center;*/
+  height: auto;
   background-color: white;
   z-index: 10;
 }
 .title {
   font-size: 40px;
   color: purple;
+  margin: 30px 0 0 0;
 }
 .subtitle{
   font-size: 17px;
   color: rgb(180, 55, 180);
+  margin: 8px 0 20px 0;
 }
 #lista{
   display: flex;
   flex-direction: column;
   place-items: center;
   color: blue;
-  margin-top: 120px;
+  margin-top: 110px;
   h2{
     margin-top: 15px;
     color: black;
@@ -77,7 +80,7 @@
   background-color: #6c757d;
   font-size: 16px;
   color: white;
-  border: none;
+  border: 1px;
   border-radius: 10px;
   cursor: pointer;
   margin-bottom: 100px;

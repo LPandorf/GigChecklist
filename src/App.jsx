@@ -35,7 +35,7 @@ export default function App() {
   const [instrumentoSelecionado, setInstrumentoSelecionado] = useState([]);
 
   const [qtdMusicos, setQtdMusicos] = useState(1);
-  const [qtdVocalistas, setQtdVocalistas] = useState(1);
+  const [qtdVocalistas, setQtdVocalistas] = useState(0);
 
   const [mostrarResumo, setMostrarResumo] = useState(false);
 
