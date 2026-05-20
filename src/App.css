@@ -1,52 +1,84 @@
-.title {
-  color: plum;
-}
 #top {
+  position: fixed;
   display: flex;
   flex-direction: column;
-  gap: 25px;
-  color: red;
-  /* flex-grow: 1; place-content: center;*/
-  place-items: center;
-  margin-top: 20px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  height: 110px;
+  background-color: white;
+  z-index: 10;
+}
+.title {
+  font-size: 40px;
+  color: purple;
+}
+.subtitle{
+  font-size: 17px;
+  color: rgb(180, 55, 180);
 }
 #lista{
   display: flex;
   flex-direction: column;
   place-items: center;
   color: blue;
-  margin-top: 20px;
+  margin-top: 120px;
+  h2{
+    margin-top: 15px;
+    color: black;
+  }
 }
 .instrumentos{
   color: darkgreen;
   align-items: flex-start;
   padding: 10px 15px;
   cursor: pointer; /*Faz o mouse virar a "mãozinha" de link*/
-  padding: 10px;
 }
 .instrumentos.marcado {
   color: black;
   font-weight: bold;
 }
+
+#resumo{
+  display: flex;
+  flex-direction: column;
+  place-items: center;
+  margin-top: 120px;
+  color: black;
+}
+.lista-final{
+  padding: 0;
+  list-style: none;
+}
+.texto-riscado {
+  text-decoration: line-through;
+  color: #a0a0a0;
+  transition: all 0.2s ease;
+}
+
 .btn-gerar {
   display: inline-block;
   width: auto;
   margin-top: 20px;
   padding: 12px 24px;
-  background-color: gray;
+  background-color: #6c757d;
   color: white;
   border: 1px;
   border-radius: 10px;
-  font-size: 14px;
+  font-size: 16px;
   cursor: pointer;
+  margin-bottom: 100px;
 }
 .btn-voltar {
+  display: inline-block;
+  width: auto;
   margin-top: 20px;
-  padding: 8px 16px;
+  padding: 12px 24px;
   background-color: #6c757d;
-  font-size: 14px;
+  font-size: 16px;
   color: white;
   border: none;
-  border-radius: 5px;
+  border-radius: 10px;
   cursor: pointer;
+  margin-bottom: 100px;
 }
